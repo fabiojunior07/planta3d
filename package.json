@@ -1,0 +1,10 @@
+{
+  "name": "planta3d",
+  "private": true,
+  "type": "module",
+  "description": "Planta 3D: anexa DXF/PDF de planta baixa e gera um 3D interativo no navegador",
+  "scripts": {
+    "dev": "node tools/serve.js",
+    "test": "node tools/test.js"
+  }
+}
